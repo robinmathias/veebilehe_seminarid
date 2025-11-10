@@ -7,7 +7,11 @@ body {
 
 h1 {
   color: darkblue;
+  font-size: 36px;
+  font-family: 'Arial', sans-serif;
   text-align: center;
+  text-transform: uppercase;
+  margin-bottom: 30px;
 }
 
 h2 {
@@ -15,6 +19,10 @@ h2 {
 }
 
 p {
+  color: #333;
   font-size: 18px;
-  line-height: 1.5;
+  font-family: 'Georgia', serif;
+  text-align: justify;
+  line-height: 1.6;
+  margin-bottom: 15px;
 }
